@@ -21,7 +21,7 @@
 | [docker-env templates](https://github.com/SerhiiMazurBeetroot?tab=repositories&q=docker-env-template) | Dockerfile | 🟢 Up | One per stack: WordPress, Bedrock, Laravel, Next.js, Directus … |
 | [directus-gu-logs](https://github.com/SerhiiMazurBeetroot/directus-gu-logs) | TypeScript | 🟢 Up | Directus extension |
 | [docker-directus](https://github.com/SerhiiMazurBeetroot/docker-directus) | bash | 🟢 Up · v1.0.0 | Docker environment for Directus, Linux and macOS |
-| [python-django-telegram](https://github.com/SerhiiMazurBeetroot/python-django-telegram) | Python | ⚪ Exited (0) 2024 | Django + PostgreSQL app working with the Telegram API |
+| [python-django-telegram](https://github.com/SerhiiMazurBeetroot/python-django-telegram) | Python | 🟢 Up | Django + PostgreSQL app working with the Telegram API |
 | [wp-migrate-theme](https://github.com/SerhiiMazurBeetroot/wp-migrate-theme) | PHP | ⚪ Exited (0) 2023 | WordPress theme migration helper |
 | [wp-migrate-gallery](https://github.com/SerhiiMazurBeetroot/wp-migrate-gallery) | PHP | ⚪ Exited (0) 2022 | Moves an existing gallery from an old WordPress site |
 | [node-websocket-abiosgaming](https://github.com/SerhiiMazurBeetroot/node-websocket-abiosgaming) | Node.js | ⚪ Exited (0) 2022 | Relays the Abios esports push API to site visitors over WebSocket |
@@ -33,7 +33,7 @@
 | CONTAINER | IMAGE | STATUS | WHAT IT DOES |
 | --- | --- | --- | --- |
 | [emb-wireless_sensor_network](https://github.com/SerhiiMazurBeetroot/emb-wireless_sensor_network) | C | 🟢 Up | Wireless sensor network |
-| [emb-diy-digital-clock](https://github.com/SerhiiMazurBeetroot/emb-diy-digital-clock) | C | 🟢 Up | DIY digital clock |
+| [emb-diy-digital-clock](https://github.com/SerhiiMazurBeetroot/emb-diy-digital-clock) | — | 🟢 Up | Diy digital clock |
 <!-- PS-EMBEDDED:END -->
 
 ### `$ docker logs serhii`
@@ -41,7 +41,12 @@
 <!-- LOGS:START -->
 ```console
 $ docker logs serhii --tail 6
-serhii  | waiting for the first run of the Update README workflow
+serhii  | 2026-12-13 17:56  push     emb-wireless_sensor_network
+serhii  | 2026-12-11 16:00  push     docker-env
+serhii  | 2026-12-08 17:59  push     emb-diy-digital-clock
+serhii  | 2026-12-01 18:05  release  docker-env 3.0.0
+serhii  | 2026-12-01 17:50  push     docker-env-template-nodejs_api
+serhii  | 2026-12-01 17:37  push     docker-env-template-directus_nextjs
 ```
 <!-- LOGS:END -->
 
