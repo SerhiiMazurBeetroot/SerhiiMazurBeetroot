@@ -1,0 +1,48 @@
+# Refreshes the auto-updated blocks of README.md (docker ps tables, docker logs).
+# GitHub turns scheduled workflows off after 60 days without activity in this repo.
+# Run it again from the Actions tab if that happens; don't add commits just to keep it alive.
+name: Update README
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # daily, 05:17 UTC
+  workflow_dispatch: # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - .github/scripts/update_readme.py
+      - .github/workflows/update-readme.yml
+
+permissions:
+  contents: write # commits the refreshed README
+
+concurrency:
+  group: update-readme
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh README
+        run: python .github/scripts/update_readme.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "README is already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "UPDATE | readme | refresh docker ps and docker logs"
+          git push

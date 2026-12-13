@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-labelledby="t d">
+  <title id="t">docker compose up serhii</title>
+  <desc id="d">An animated terminal: docker compose starts the containers php, nextjs, directus and wordpress, then a container named serhii logs: Hi, I'm Serhii Mazur, a web developer, building docker-env and learning embedded C.</desc>
+  <style>
+    .l { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; fill: #c9d1d9; opacity: 0; }
+    .p { fill: #3fb950; }
+    .ok { fill: #3fb950; }
+    .dim { fill: #8b949e; }
+    .name { fill: #2496ed; }
+    .warn { fill: #d29922; }
+  </style>
+
+  <rect width="760" height="330" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect width="760" height="36" rx="12" fill="#161b22"/>
+  <rect y="24" width="760" height="12" fill="#161b22"/>
+  <circle cx="22" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="18" r="6" fill="#27c93f"/>
+  <text x="380" y="23" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#8b949e">~/projects — zsh</text>
+
+  <text class="l" x="24" y="68"><tspan class="p">$</tspan> docker compose up serhii<set attributeName="opacity" to="1" begin="0.3s" fill="freeze"/></text>
+  <text class="l" x="24" y="96"><tspan class="dim">[+] Running 5/5</tspan><set attributeName="opacity" to="1" begin="1.1s" fill="freeze"/></text>
+  <text class="l" x="24" y="120"> <tspan class="ok">✔</tspan> Container <tspan class="name">php</tspan>         Started<set attributeName="opacity" to="1" begin="1.5s" fill="freeze"/></text>
+  <text class="l" x="24" y="144"> <tspan class="ok">✔</tspan> Container <tspan class="name">wordpress</tspan>   Started<set attributeName="opacity" to="1" begin="1.8s" fill="freeze"/></text>
+  <text class="l" x="24" y="168"> <tspan class="ok">✔</tspan> Container <tspan class="name">nextjs</tspan>      Started<set attributeName="opacity" to="1" begin="2.1s" fill="freeze"/></text>
+  <text class="l" x="24" y="192"> <tspan class="ok">✔</tspan> Container <tspan class="name">directus</tspan>    Started<set attributeName="opacity" to="1" begin="2.4s" fill="freeze"/></text>
+  <text class="l" x="24" y="216"> <tspan class="warn">◐</tspan> Container <tspan class="name">embedded-c</tspan>  Learning<set attributeName="opacity" to="1" begin="2.7s" fill="freeze"/></text>
+  <text class="l" x="24" y="250"><tspan class="name">serhii  |</tspan> Hi, I'm Serhii Mazur, a web developer.<set attributeName="opacity" to="1" begin="3.4s" fill="freeze"/></text>
+  <text class="l" x="24" y="274"><tspan class="name">serhii  |</tspan> Building docker-env: many local sites, one HTTPS proxy.<set attributeName="opacity" to="1" begin="4.0s" fill="freeze"/></text>
+  <text class="l" x="24" y="306"><tspan class="p">$</tspan><set attributeName="opacity" to="1" begin="4.6s" fill="freeze"/></text>
+  <rect x="40" y="294" width="9" height="16" fill="#c9d1d9" opacity="0">
+    <set attributeName="opacity" to="1" begin="4.6s" fill="freeze"/>
+    <animate attributeName="fill-opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.2s" begin="4.6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
