@@ -73,19 +73,21 @@ serhii  | 2026-12-01 17:37  push     docker-env-template-directus_nextjs
 
 ### `$ docker exec -it serhii sh`
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/{{LINKEDIN}}/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/serhii-mazur/)
 
 <details>
   <summary><code>$ docker stats serhii</code></summary>
   <br>
   <img height="165" alt="Serhii Mazur's GitHub stats: stars, commits, pull requests and issues" src="https://github-readme-stats.vercel.app/api?username=SerhiiMazurBeetroot&count_private=true&show_icons=true&theme=dracula&hide_border=true" />
+  <br>
   <img height="165" alt="Serhii Mazur's most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SerhiiMazurBeetroot&hide=html,css&langs_count=8&layout=compact&theme=dracula&hide_border=true" />
   <br><br>
   <a href="https://u8views.com/github/SerhiiMazurBeetroot"><img alt="Profile views per day, week, month and in total" src="https://u8views.com/api/v1/github/profiles/83086006/views/day-week-month-total-count.svg" /></a>
 </details>
 
 <div align="center">
+  <br>
   <a href="https://github.com/SerhiiMazurBeetroot/SerhiiMazurBeetroot/actions/workflows/update-readme.yml"><img src="https://github.com/SerhiiMazurBeetroot/SerhiiMazurBeetroot/actions/workflows/update-readme.yml/badge.svg" alt="Update README workflow status" /></a>
   <br>
-  <sub><code>restart: unless-stopped</code> · <code>docker ps</code> and <code>docker logs</code> refresh daily from the GitHub API (<a href="https://github.com/SerhiiMazurBeetroot/SerhiiMazurBeetroot/blob/main/.github/scripts/update_readme.py">how</a>) · thanks for stopping by</sub>
+  <sub><code>restart: unless-stopped</code> · thanks for stopping by</sub>
 </div>
