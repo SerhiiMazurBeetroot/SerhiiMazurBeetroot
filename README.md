@@ -42,9 +42,9 @@
 <!-- LOGS:START -->
 ```console
 $ docker logs serhii --tail 6
+serhii  | 2026-12-15 19:53  push     docker-env
 serhii  | 2026-12-14 20:26  push     emb-datalogger-bootloader
 serhii  | 2026-12-13 17:56  push     emb-wireless_sensor_network
-serhii  | 2026-12-11 16:00  push     docker-env
 serhii  | 2026-12-08 17:59  push     emb-diy-digital-clock
 serhii  | 2026-12-01 18:05  release  docker-env 3.0.0
 serhii  | 2026-12-01 17:50  push     docker-env-template-nodejs_api
