@@ -17,8 +17,8 @@
 <!-- PS:START -->
 | CONTAINER | IMAGE | STATUS | WHAT IT DOES |
 | --- | --- | --- | --- |
-| [docker-env](https://github.com/SerhiiMazurBeetroot/docker-env) | bash, Next.js | 🟢 Up · v3.0.0 | Local multi-site Docker environment, terminal menu + Web UI |
 | [docker-env templates](https://github.com/SerhiiMazurBeetroot?tab=repositories&q=docker-env-template) | Dockerfile | 🟢 Up | One per stack: WordPress, Bedrock, Laravel, Next.js, Directus … |
+| [docker-env](https://github.com/SerhiiMazurBeetroot/docker-env) | bash, Next.js | 🟢 Up · v3.0.0 | Local multi-site Docker environment, terminal menu + Web UI |
 | [directus-gu-logs](https://github.com/SerhiiMazurBeetroot/directus-gu-logs) | TypeScript | 🟢 Up | Directus extension |
 | [docker-directus](https://github.com/SerhiiMazurBeetroot/docker-directus) | bash | 🟢 Up · v1.0.0 | Docker environment for Directus, Linux and macOS |
 | [python-django-telegram](https://github.com/SerhiiMazurBeetroot/python-django-telegram) | Python | 🟢 Up | Django + PostgreSQL app working with the Telegram API |
@@ -42,12 +42,12 @@
 <!-- LOGS:START -->
 ```console
 $ docker logs serhii --tail 6
-serhii  | 2026-12-16 19:43  push     docker-env
+serhii  | 2026-12-17 19:34  push     docker-env-template-bedrock
+serhii  | 2026-12-17 17:05  push     docker-env
 serhii  | 2026-12-14 20:26  push     emb-datalogger-bootloader
 serhii  | 2026-12-13 17:56  push     emb-wireless_sensor_network
 serhii  | 2026-12-08 17:59  push     emb-diy-digital-clock
 serhii  | 2026-12-01 18:05  release  docker-env 3.0.0
-serhii  | 2026-12-01 17:50  push     docker-env-template-nodejs_api
 ```
 <!-- LOGS:END -->
 
