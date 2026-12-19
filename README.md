@@ -32,6 +32,7 @@
 <!-- PS-EMBEDDED:START -->
 | CONTAINER | IMAGE | STATUS | WHAT IT DOES |
 | --- | --- | --- | --- |
+| [emb-diy-xr2206-generator](https://github.com/SerhiiMazurBeetroot/emb-diy-xr2206-generator) | — | 🟢 Up | Diy xr2206 generator |
 | [emb-datalogger-bootloader](https://github.com/SerhiiMazurBeetroot/emb-datalogger-bootloader) | C | 🟢 Up | Datalogger bootloader |
 | [emb-wireless_sensor_network](https://github.com/SerhiiMazurBeetroot/emb-wireless_sensor_network) | C | 🟢 Up | Wireless sensor network |
 | [emb-diy-digital-clock](https://github.com/SerhiiMazurBeetroot/emb-diy-digital-clock) | — | 🟢 Up | Diy digital clock |
@@ -42,12 +43,12 @@
 <!-- LOGS:START -->
 ```console
 $ docker logs serhii --tail 6
+serhii  | 2026-12-18 18:06  push     emb-diy-xr2206-generator
 serhii  | 2026-12-17 19:34  push     docker-env-template-bedrock
 serhii  | 2026-12-17 17:05  push     docker-env
 serhii  | 2026-12-14 20:26  push     emb-datalogger-bootloader
 serhii  | 2026-12-13 17:56  push     emb-wireless_sensor_network
 serhii  | 2026-12-08 17:59  push     emb-diy-digital-clock
-serhii  | 2026-12-01 18:05  release  docker-env 3.0.0
 ```
 <!-- LOGS:END -->
 
