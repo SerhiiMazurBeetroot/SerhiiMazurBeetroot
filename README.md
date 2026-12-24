@@ -17,8 +17,8 @@
 <!-- PS:START -->
 | CONTAINER | IMAGE | STATUS | WHAT IT DOES |
 | --- | --- | --- | --- |
-| [docker-env templates](https://github.com/SerhiiMazurBeetroot?tab=repositories&q=docker-env-template) | Dockerfile | 🟢 Up | One per stack: WordPress, Bedrock, Laravel, Next.js, Directus … |
 | [docker-env](https://github.com/SerhiiMazurBeetroot/docker-env) | bash, Next.js | 🟢 Up · v3.0.0 | Local multi-site Docker environment, terminal menu + Web UI |
+| [docker-env templates](https://github.com/SerhiiMazurBeetroot?tab=repositories&q=docker-env-template) | Dockerfile | 🟢 Up | One per stack: WordPress, Bedrock, Laravel, Next.js, Directus … |
 | [directus-gu-logs](https://github.com/SerhiiMazurBeetroot/directus-gu-logs) | TypeScript | 🟢 Up | Directus extension |
 | [docker-directus](https://github.com/SerhiiMazurBeetroot/docker-directus) | bash | 🟢 Up · v1.0.0 | Docker environment for Directus, Linux and macOS |
 | [python-django-telegram](https://github.com/SerhiiMazurBeetroot/python-django-telegram) | Python | 🟢 Up | Django + PostgreSQL app working with the Telegram API |
@@ -43,8 +43,8 @@
 <!-- LOGS:START -->
 ```console
 $ docker logs serhii --tail 6
-serhii  | 2026-12-22 16:34  push     docker-env-template-nextjs
-serhii  | 2026-12-22 16:32  push     docker-env
+serhii  | 2026-12-24 08:58  push     docker-env
+serhii  | 2026-12-23 19:12  push     docker-env-template-nextjs
 serhii  | 2026-12-22 16:29  push     docker-env-template-nodejs_api
 serhii  | 2026-12-22 16:28  push     docker-env-template-bedrock
 serhii  | 2026-12-22 16:23  push     docker-env-template-wordpress
